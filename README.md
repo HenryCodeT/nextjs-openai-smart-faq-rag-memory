@@ -12,7 +12,7 @@ A minimal web chat assistant demonstrating **RAG (Retrieval-Augmented Generation
 
 ## 📸 Preview
 
-![Smart FAQ Assistant UI](./image.png)
+![Smart FAQ Assistant UI](public/image.png)
 
 ## 📋 Prerequisites
 
