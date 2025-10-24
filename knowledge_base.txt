@@ -1,0 +1,16 @@
+# knowledge_base.txt (Example Bootcamp Policies - Fictional)
+
+1. Hardware Requirements:
+All students must have a computer with at least 8 GB RAM and a stable internet connection. 16 GB RAM is recommended.
+
+2. Refund Policy:
+Full refunds are accepted only within the first 7 calendar days after enrollment. After that period, partial credit for future courses may be provided.
+
+3. Class Schedule:
+Live sessions are held Monday, Wednesday, and Friday from 7:00 PM to 9:00 PM (GMT-5). Recordings are available 2 hours after the session ends.
+
+4. Final Project:
+The final project is mandatory: an AI Agent implementing RAG and at least two tool calls. Delivery is due in Week 5.
+
+5. Technical Support:
+Technical support is available via Slack from 9:00 AM to 5:00 PM (GMT-5), Monday through Friday.
